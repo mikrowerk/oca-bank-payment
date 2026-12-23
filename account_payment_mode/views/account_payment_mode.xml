@@ -13,7 +13,6 @@
                         invisible="active"
                     />
                     <group name="main">
-                        <field name="sequence" />
                         <field name="name" />
                         <field
                             name="company_id"
